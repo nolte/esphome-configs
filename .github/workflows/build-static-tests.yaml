@@ -12,19 +12,19 @@ concurrency:
 
 jobs:
   static:
-    uses: nolte/gh-plumbing/.github/workflows/reusable-pre-commit.yaml@94c5df1f51f86827506525832da86a8ff89a2877 # v4.0.0
+    uses: nolte/gh-plumbing/.github/workflows/reusable-pre-commit.yaml@fdb5f6073c92d2622debadc0ea9da2c088aa5412 # v4.1.0
     permissions:
       contents: read
 
   security:
-    uses: nolte/gh-plumbing/.github/workflows/reusable-trivy.yaml@94c5df1f51f86827506525832da86a8ff89a2877 # v4.0.0
+    uses: nolte/gh-plumbing/.github/workflows/reusable-trivy.yaml@fdb5f6073c92d2622debadc0ea9da2c088aa5412 # v4.1.0
     permissions:
       contents: read # for actions/checkout to fetch code
       security-events: write # for github/codeql-action/upload-sarif to upload SARIF results
       actions: read # only required for a private repository by github/codeql-action/upload-sarif to get the Action run status
 
   chain-bench:
-    uses: nolte/gh-plumbing/.github/workflows/reusable-chain-bench.yaml@94c5df1f51f86827506525832da86a8ff89a2877 # v4.0.0
+    uses: nolte/gh-plumbing/.github/workflows/reusable-chain-bench.yaml@fdb5f6073c92d2622debadc0ea9da2c088aa5412 # v4.1.0
     permissions:
       contents: read
     secrets:
